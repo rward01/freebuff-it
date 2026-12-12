@@ -6,6 +6,7 @@ dist
 !.dev.vars.example
 .DS_Store
 *.log
+AGENTS.md
 
 .vercel
 .env*
